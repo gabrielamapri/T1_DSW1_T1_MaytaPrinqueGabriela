@@ -1,0 +1,6 @@
+@DSW1_T1_MAYTA_PRINQUE_GABRIELA_HostAddress = http://localhost:5198
+
+GET {{DSW1_T1_MAYTA_PRINQUE_GABRIELA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
